@@ -1,0 +1,33 @@
+---
+globs: *Api*.js,*Dataset*.js,*Join*.js
+description: API and dataset management patterns
+---
+
+# API and Dataset Management Patterns
+
+## API Management
+- **API Builder**: [src/components/ApiBuilder.js](mdc:src/components/ApiBuilder.js) - Core API creation
+- **API Catalog**: [src/pages/ApiCatalog.js](mdc:src/pages/ApiCatalog.js) - Main API listing page
+- **API Configuration**: [src/config/apiPageConfig.js](mdc:src/config/apiPageConfig.js) - API page settings
+- **API Categories**: [src/constants/apiCategories.js](mdc:src/constants/apiCategories.js) - Category definitions
+
+## Dataset Management
+- **Dataset Upload**: [src/components/DatasetUploadDialog.js](mdc:src/components/DatasetUploadDialog.js)
+- **Dataset Creation**: [src/components/DatasetCreationWizard.js](mdc:src/components/DatasetCreationWizard.js)
+- **Dataset Configuration**: [src/config/datasetPageConfig.js](mdc:src/config/datasetPageConfig.js)
+- **Dataset Display**: [src/components/JsonTableDisplay.js](mdc:src/components/JsonTableDisplay.js)
+
+## Join Operations
+- **Join Builder**: [src/components/JoinTablesBuilder.js](mdc:src/components/JoinTablesBuilder.js) - Main join functionality
+- **Visual Join**: [src/components/VisualJoinBuilder.js](mdc:src/components/VisualJoinBuilder.js) - Visual interface
+- **Join Tests**: [src/pages/JoinTablesTest.js](mdc:src/pages/JoinTablesTest.js) - Testing components
+
+## Data Visualization
+- **Table Display**: [src/components/JsonTableDisplay.js](mdc:src/components/JsonTableDisplay.js)
+- **Data Lineage**: [src/components/DataLineageGraph.js](mdc:src/components/DataLineageGraph.js)
+- **Interactive Tables**: [src/components/InteractiveEmployeeTable.js](mdc:src/components/InteractiveEmployeeTable.js)
+
+## Filtering and Search
+- **Universal Filter**: [src/components/UniversalFilter.js](mdc:src/components/UniversalFilter.js)
+- **Global Search**: [src/components/DatasetGlobalSearch.js](mdc:src/components/DatasetGlobalSearch.js)
+- **Filter Configs**: [src/config/filterConfigs.js](mdc:src/config/filterConfigs.js)

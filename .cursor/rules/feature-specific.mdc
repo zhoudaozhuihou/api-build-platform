@@ -1,0 +1,36 @@
+---
+description: Feature-specific implementation guidelines
+---
+
+# Feature-Specific Guidelines
+
+## Internationalization (i18n)
+- **Provider**: [src/i18n/I18nProvider.js](mdc:src/i18n/I18nProvider.js)
+- **Locales**: [src/i18n/locales/](mdc:src/i18n/locales/)
+- **Hook**: [src/hooks/useI18n.js](mdc:src/hooks/useI18n.js)
+- Use react-intl for translations
+
+## Feature Flags
+- **Context**: [src/contexts/FeatureFlagContext.js](mdc:src/contexts/FeatureFlagContext.js)
+- **Guard**: [src/components/FeatureGuard.js](mdc:src/components/FeatureGuard.js)
+- **HOC**: [src/hoc/withFeatureAccess.js](mdc:src/hoc/withFeatureAccess.js)
+
+## Authentication
+- **Auth Components**: [src/components/auth/](mdc:src/components/auth/)
+- **Auth Pages**: [src/pages/auth/](mdc:src/pages/auth/)
+- **Permission Hook**: [src/hooks/usePermission.js](mdc:src/hooks/usePermission.js)
+
+## Database Integration
+- **Connection**: [src/components/DatabaseConnection.js](mdc:src/components/DatabaseConnection.js)
+- **SQL Editor**: [src/components/SqlEditor.js](mdc:src/components/SqlEditor.js)
+- Use mysql2 for database connections
+
+## Data Visualization
+- **Charts**: Use ECharts via echarts-for-react
+- **Tables**: [src/components/JsonTableDisplay.js](mdc:src/components/JsonTableDisplay.js)
+- **Graphs**: [src/components/DataLineageGraph.js](mdc:src/components/DataLineageGraph.js)
+
+## File Upload
+- **Upload Components**: [src/components/ApiUploadForm.js](mdc:src/components/ApiUploadForm.js), [src/components/DatasetUploadDialog.js](mdc:src/components/DatasetUploadDialog.js)
+- Use react-dropzone for file handling
+- Support CSV and JSON formats

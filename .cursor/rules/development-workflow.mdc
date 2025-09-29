@@ -1,0 +1,38 @@
+---
+alwaysApply: true
+description: Development workflow and best practices
+---
+
+# Development Workflow
+
+## Getting Started
+1. Install dependencies: `npm ci`
+2. Start development server: `npm start` (runs on port 3001)
+3. Start backend server: `npm run server` (if needed)
+
+## Code Organization
+- **Components**: Place reusable UI components in [src/components/](mdc:src/components/)
+- **Pages**: Route-level components in [src/pages/](mdc:src/pages/)
+- **Services**: API calls and external services in [src/services/](mdc:src/services/)
+- **Utils**: Helper functions in [src/utils/](mdc:src/utils/)
+
+## File Naming Conventions
+- Components: PascalCase (e.g., `ApiBuilder.js`)
+- Pages: PascalCase with "Page" suffix (e.g., `ApiCatalog.js`)
+- Utilities: camelCase (e.g., `apiUtils.js`)
+- Constants: camelCase (e.g., `apiCategories.js`)
+
+## Import Patterns
+- Use relative imports for local files
+- Group imports: React, third-party, local components, utilities
+- Follow existing import patterns in components
+
+## Testing and Development
+- Use demo pages in [src/pages/](mdc:src/pages/) for testing new features
+- Follow existing test patterns: `*Test.js`, `*Demo.js`
+- Use backup files for major refactoring: `*_backup.js`
+
+## Documentation
+- Update relevant markdown files in project root
+- Follow existing documentation patterns
+- Include usage examples for new components

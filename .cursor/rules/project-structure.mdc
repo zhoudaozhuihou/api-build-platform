@@ -1,0 +1,51 @@
+---
+alwaysApply: true
+description: Project structure and architecture overview
+---
+
+# API Build Example Project Structure
+
+This is a React-based API management and dataset visualization platform built with Vite, Material-UI, and Redux.
+
+## Core Architecture
+
+- **Entry Point**: [src/index.js](mdc:src/index.js) - Main application entry
+- **App Component**: [src/App.js](mdc:src/App.js) - Root component with routing
+- **Configuration**: [vite.config.js](mdc:vite.config.js) - Vite build configuration
+- **Package Management**: [package.json](mdc:package.json) - Dependencies and scripts
+
+## Key Directories
+
+### Components (`src/components/`)
+- **API Management**: ApiBuilder.js, ApiList.js, ApiCatalog.js
+- **Dataset Management**: DatasetUploadDialog.js, DatasetCreationWizard.js
+- **Data Visualization**: JsonTableDisplay.js, DataLineageGraph.js
+- **Join Operations**: JoinTablesBuilder.js, VisualJoinBuilder.js
+- **UI Components**: Layout.js, Navigation.js, UniversalFilter.js
+
+### Pages (`src/pages/`)
+- **Main Pages**: HomePage.js, ApiCatalog.js, DatasetsPage.js
+- **Demo Pages**: Various test and demo components for features
+- **Admin Pages**: Admin functionality in `admin/` subdirectory
+
+### State Management (`src/redux/`)
+- **Store**: [src/redux/store.js](mdc:src/redux/store.js) - Redux store configuration
+- **Slices**: [src/redux/slices/](mdc:src/redux/slices/) - Redux Toolkit slices
+
+### Configuration (`src/config/`)
+- **Page Configs**: apiPageConfig.js, datasetPageConfig.js
+- **Filter Configs**: filterConfigs.js, marketConfig.js
+
+## Development Scripts
+- `npm start` - Start development server on port 3001
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run server` - Start backend server
+
+## Key Features
+- API catalog management with filtering and search
+- Dataset upload and visualization
+- Visual join builder for table relationships
+- Multi-language support (i18n)
+- Feature flag system
+- Universal filtering system

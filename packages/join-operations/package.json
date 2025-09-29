@@ -1,0 +1,33 @@
+{
+  "name": "@api-build-example/join-operations",
+  "version": "1.0.0",
+  "description": "Join operations and visual join builder components",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@api-build-example/shared-ui": "file:../shared-ui",
+    "@api-build-example/state-management": "file:../state-management",
+    "axios": "1.12.2",
+    "mysql2": "3.15.0",
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "reactflow": "^11.11.4"
+  },
+  "peerDependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^1.3.2",
+    "vite": "^6.3.6"
+  }
+}

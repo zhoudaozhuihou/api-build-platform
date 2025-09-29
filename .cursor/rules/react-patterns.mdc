@@ -1,0 +1,34 @@
+---
+globs: *.js,*.jsx
+description: React development patterns and conventions
+---
+
+# React Development Patterns
+
+## Component Structure
+- Use functional components with hooks
+- Follow the existing component organization in [src/components/](mdc:src/components/)
+- Implement proper error boundaries using [src/components/ErrorBoundary.js](mdc:src/components/ErrorBoundary.js)
+
+## State Management
+- Use Redux Toolkit for global state: [src/redux/store.js](mdc:src/redux/store.js)
+- Local state with useState/useReducer for component-specific state
+- Follow existing patterns in [src/redux/slices/](mdc:src/redux/slices/)
+
+## Styling
+- Use Material-UI components and theming: [src/theme.js](mdc:src/theme.js)
+- Follow existing styling patterns in components
+- Use clsx for conditional class names
+
+## Routing
+- Use React Router DOM v5 (existing version)
+- Follow routing patterns in [src/App.js](mdc:src/App.js)
+
+## Hooks
+- Custom hooks in [src/hooks/](mdc:src/hooks/)
+- Follow existing patterns: useHomePage.js, useI18n.js, usePermission.js
+
+## Component Patterns
+- Use Higher-Order Components (HOCs) from [src/hoc/](mdc:src/hoc/)
+- Implement feature guards using [src/components/FeatureGuard.js](mdc:src/components/FeatureGuard.js)
+- Use context providers for feature flags: [src/contexts/FeatureFlagContext.js](mdc:src/contexts/FeatureFlagContext.js)

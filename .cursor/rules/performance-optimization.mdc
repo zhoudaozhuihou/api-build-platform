@@ -1,0 +1,41 @@
+---
+globs: *.js,*.jsx
+description: Performance optimization guidelines
+---
+
+# Performance Optimization Guidelines
+
+## Component Optimization
+- Use React.memo for expensive components
+- Implement proper dependency arrays in useEffect
+- Avoid unnecessary re-renders with useCallback and useMemo
+- Follow patterns in optimized components like [src/pages/ApiCatalog_optimized.js](mdc:src/pages/ApiCatalog_optimized.js)
+
+## State Management
+- Use Redux Toolkit for efficient state updates
+- Implement proper selectors to avoid unnecessary subscriptions
+- Follow patterns in [src/redux/slices/](mdc:src/redux/slices/)
+
+## Data Loading
+- Implement proper loading states
+- Use pagination for large datasets
+- Cache API responses when appropriate
+- Follow patterns in [src/services/](mdc:src/services/)
+
+## Bundle Optimization
+- Use dynamic imports for code splitting
+- Lazy load heavy components
+- Optimize images and assets
+- Follow Vite configuration in [vite.config.js](mdc:vite.config.js)
+
+## Memory Management
+- Clean up event listeners and subscriptions
+- Avoid memory leaks in useEffect cleanup
+- Use proper dependency arrays
+- Follow cleanup patterns in existing components
+
+## Large Dataset Handling
+- Use virtualization for large lists
+- Implement proper filtering and search
+- Use pagination or infinite scroll
+- Follow patterns in [src/components/JsonTableDisplay.js](mdc:src/components/JsonTableDisplay.js)

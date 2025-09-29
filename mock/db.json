@@ -1,0 +1,118 @@
+{
+  "users": [
+    {
+      "id": "user_001",
+      "username": "admin",
+      "email": "admin@example.com",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": "user_002",
+      "username": "developer",
+      "email": "dev@example.com",
+      "role": "developer",
+      "status": "active",
+      "createdAt": "2024-01-02T00:00:00Z",
+      "updatedAt": "2024-01-02T00:00:00Z"
+    }
+  ],
+  "apis": [
+    {
+      "id": "api_001",
+      "name": "用户管理API",
+      "description": "用户相关的API集合",
+      "version": "1.0.0",
+      "basePath": "/api/v1/users",
+      "status": "published",
+      "type": "lowcode_db",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z",
+      "endpoints": [
+        {
+          "id": "endpoint_001",
+          "name": "获取用户列表",
+          "path": "/",
+          "method": "GET",
+          "description": "获取所有用户列表"
+        }
+      ]
+    }
+  ],
+  "datasets": [
+    {
+      "id": "dataset_001",
+      "name": "用户数据集",
+      "description": "包含用户信息的数据集",
+      "type": "csv",
+      "size": 1024,
+      "rows": 100,
+      "columns": 5,
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2025-09-28T23:41:35.052Z",
+      "linkedApis": [
+        "api_001"
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "id": "conn_001",
+      "name": "主数据库",
+      "type": "mysql",
+      "host": "localhost",
+      "port": 3306,
+      "database": "api_platform",
+      "status": "connected",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "updatedAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "subscriptions": [
+    {
+      "id": "sub_001",
+      "userId": "user_002",
+      "apiId": "api_001",
+      "plan": "basic",
+      "status": "active",
+      "createdAt": "2024-01-01T00:00:00Z",
+      "expiresAt": "2024-12-31T23:59:59Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_001",
+      "userId": "user_002",
+      "title": "API订阅成功",
+      "message": "您已成功订阅用户管理API",
+      "type": "success",
+      "read": false,
+      "createdAt": "2024-01-01T00:00:00Z"
+    }
+  ],
+  "datasetMappings": [
+    {
+      "id": "mapping_1759102895360",
+      "datasetId": "dataset_001",
+      "dbConnection": "conn_001",
+      "tableName": "users",
+      "fieldMappings": [
+        {
+          "datasetField": "username",
+          "dbField": "username"
+        }
+      ],
+      "queryConditions": [
+        {
+          "field": "status",
+          "operator": "=",
+          "value": "active"
+        }
+      ],
+      "createdAt": "2025-09-28T23:41:35.360Z"
+    }
+  ]
+}
