@@ -190,11 +190,11 @@ function ReviewOrdersPage() {
   const apis = useSelector(selectAllApis);
   const datasets = useSelector(selectAllDatasets);
 
-  const filteredApis = apis.filter(api => (api.name || '').toLowerCase().includes(searchQuery.toLowerCase()));
+  const filteredApis = (apis || []).filter(api => (api.name || '').toLowerCase().includes(searchQuery.toLowerCase()));
   const pendingApis = filteredApis.filter(api => api.status === API_STATUS.PENDING_REVIEW);
   const publishedApis = filteredApis.filter(api => api.status === API_STATUS.PUBLISHED);
 
-  const filteredDatasets = datasets.filter(ds => (ds.name || '').toLowerCase().includes(searchQuery.toLowerCase()));
+  const filteredDatasets = (datasets || []).filter(ds => (ds.name || '').toLowerCase().includes(searchQuery.toLowerCase()));
   const pendingDatasets = filteredDatasets.filter(ds => ds.status === DATASET_STATUS.PENDING_REVIEW);
   const publishedDatasets = filteredDatasets.filter(ds => ds.status === DATASET_STATUS.PUBLISHED);
 

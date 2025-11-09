@@ -41,6 +41,7 @@ import { ModernUserDashboard } from '@api-build-example/user-management';
 
 // 统一管理页面组件
 import UnifiedManagementPage from './pages/admin/UnifiedManagementPage';
+import ManagementCenter from './pages/ManagementCenter';
 import UnauthorizedPage from './pages/admin/UnauthorizedPage';
 import ProtectedRoute from './components/ProtectedRoute';
 
@@ -153,6 +154,21 @@ function AppContent() {
                   <ModernUserDashboard />
                 </div>
               </Route>
+              <Route path="/review-center">
+                <Container maxWidth="lg" style={{ marginTop: '2rem', marginBottom: '2rem' }}>
+                  <ReviewCenterPage />
+                </Container>
+              </Route>
+              <Route path="/order-center">
+                <Container maxWidth="lg" style={{ marginTop: '2rem', marginBottom: '2rem' }}>
+                  <OrderCenterPage />
+                </Container>
+              </Route>
+              <Route path="/create-api">
+                <Container maxWidth="lg" style={{ marginTop: '2rem', marginBottom: '2rem' }}>
+                  <ProtectedLowCode />
+                </Container>
+              </Route>
               <Route path="/review">
                 <Container maxWidth="lg" style={{ marginTop: '2rem', marginBottom: '2rem' }}>
                   <ProtectedReviewOrdersPage />
@@ -205,6 +221,13 @@ function AppContent() {
                 permissions="admin_view"
                 component={UnifiedManagementPage}
               />
+              
+              {/* 新的管理中心路由 - 整合API、数据集、用户管理 */}
+              <Route path="/management">
+                <div style={{ padding: 0, margin: 0 }}>
+                  <ManagementCenter />
+                </div>
+              </Route>
               
               <Route path="/unauthorized" component={UnauthorizedPage} />
               <Route path="*" component={NotFoundPage} />

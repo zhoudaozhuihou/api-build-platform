@@ -2637,7 +2637,9 @@ const ApiCatalog = () => {
           )}
 
           {/* 左侧分类面板 - 增加宽度 */}
-          <Grid item xs={12} md={4} lg={3}>
+          <Grid container spacing={1}>
+          {/* 左侧 - API分类面板 */}
+          <Grid item xs={12} sm={12} md={4} lg={3} xl={3}>
             <Paper className={classes.leftPanel}>
               <div className={classes.stickyListHeader}>
                 <Typography className={classes.headerTitleText}>
@@ -2659,14 +2661,14 @@ const ApiCatalog = () => {
             </Paper>
           </Grid>
 
-          {/* 右侧内容区 - 减少宽度 */}
-          <Grid item xs={12} md={8} lg={9}>
+          {/* 右侧 - API列表面板 */}
+          <Grid item xs={12} sm={12} md={8} lg={9} xl={9}>
             <Paper className={classes.rightPanel}>
               {/* 始终显示API列表 */}
               <div>
-                <Grid container spacing={3} className={classes.apiGridContainer}>
+                <Grid container spacing={1} className={classes.apiGridContainer}>
                   {getCurrentPageApis().map((api) => (
-                    <Grid item xs={12} sm={6} md={6} lg={4} xl={3} key={api.id} className={classes.apiGridItem}>
+                    <Grid item xs={12} sm={6} md={6} lg={4} xl={4} key={api.id} className={classes.apiGridItem}>
                       {renderApiCard(api)}
                     </Grid>
                   ))}
@@ -2810,4 +2812,4 @@ const ApiCatalog = () => {
   );
 };
 
-export default ApiCatalog; 
+export default ApiCatalog;

@@ -59,6 +59,13 @@ function Layout({ children }) {
       module: MODULES.API_MANAGEMENT
     },
     {
+      text: 'menu.createApi',
+      icon: <LowCodeIcon />,
+      path: '/lowcode',
+      description: 'menu.createApi.description',
+      module: MODULES.LOWCODE_BUILDER
+    },
+    {
       text: 'menu.datasets',
       icon: <DatasetIcon />,
       path: '/datasets',
@@ -66,17 +73,17 @@ function Layout({ children }) {
       module: MODULES.DATASET_MANAGEMENT
     },
     {
-      text: 'menu.lowCodeBuilder',
-      icon: <LowCodeIcon />,
-      path: '/lowcode',
-      description: 'menu.lowCodeBuilder.description',
-      module: MODULES.LOWCODE_BUILDER
+      text: 'menu.review',
+      icon: <OrderIcon />,
+      path: '/review',
+      description: 'menu.review.description',
+      module: MODULES.REVIEW_ORDERS
     },
     {
-      text: 'menu.reviewOrders',
+      text: 'menu.orders',
       icon: <OrderIcon />,
-      path: '/review-orders',
-      description: 'menu.reviewOrders.description',
+      path: '/orders',
+      description: 'menu.orders.description',
       module: MODULES.REVIEW_ORDERS
     },
     {

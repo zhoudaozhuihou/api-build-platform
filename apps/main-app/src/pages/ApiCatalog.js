@@ -241,10 +241,17 @@ const useStyles = makeStyles((theme) => ({
     overflow: 'hidden',
     border: '1px solid rgba(0,0,0,0.05)',
     height: 'fit-content',
-    minWidth: '280px',
-    position: 'sticky',
-    top: theme.spacing(3),
-    maxHeight: 'calc(100vh - 200px)',
+    [theme.breakpoints.up('md')]: {
+      position: 'sticky',
+      top: theme.spacing(3),
+      maxHeight: 'calc(100vh - 200px)',
+      minWidth: '280px',
+    },
+    [theme.breakpoints.down('sm')]: {
+      position: 'static',
+      maxHeight: 'none',
+      marginBottom: theme.spacing(2),
+    },
     zIndex: 1,
   },
   rightPanel: {
@@ -2719,7 +2726,7 @@ const ApiCatalog = () => {
         <ApiTotalStats totalCount={filteredApis.length} />
       </Paper>
 
-      <Container maxWidth="xl">
+      <Container maxWidth="lg" style={{ padding: '0 16px' }}>
         {/* 顶部筛选器区域 */}
         <Paper style={{ marginBottom: 24, padding: 0 }} elevation={2}>
           <ApiFilter
@@ -2749,9 +2756,9 @@ const ApiCatalog = () => {
           />
         </Paper>
 
-        <Grid container spacing={3}>
+        <Grid container spacing={1}>
           {/* 左侧 - API分类面板 */}
-          <Grid item xs={12} md={3} lg={3}>
+          <Grid item xs={12} sm={12} md={4} lg={3} xl={3}>
             <Paper className={classes.leftPanel}>
               <div className={classes.stickyListHeader}>
                 <Typography className={classes.headerTitleText}>
@@ -2774,7 +2781,7 @@ const ApiCatalog = () => {
           </Grid>
 
           {/* 右侧 - API列表面板 */}
-          <Grid item xs={12} md={9} lg={9}>
+          <Grid item xs={12} sm={12} md={8} lg={9} xl={9}>
             <Paper className={classes.rightPanel}>
               {/* API统计信息栏 */}
               <Box className={classes.rightPanelHeader}>
@@ -2811,9 +2818,9 @@ const ApiCatalog = () => {
               
               {/* 始终显示API列表 */}
               <div>
-                <Grid container spacing={3} className={classes.apiGridContainer}>
+                <Grid container spacing={1} className={classes.apiGridContainer}>
                   {getCurrentPageApis().map((api) => (
-                    <Grid item xs={12} sm={12} md={6} lg={4} xl={3} key={api.id} className={classes.apiGridItem}>
+                    <Grid item xs={12} sm={6} md={6} lg={4} xl={4} key={api.id} className={classes.apiGridItem}>
                       {renderApiCard(api)}
                     </Grid>
                   ))}
